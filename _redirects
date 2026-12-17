@@ -1,1 +1,3 @@
-https://www.skinwellai.com/* https://skinwellai.com/:splat 301
+# Workers static assets reject absolute URLs (API error 100324).
+# www.skinwellai.com → skinwellai.com is not done here: the zone's DNS
+# points at GitHub Pages, not this Worker.

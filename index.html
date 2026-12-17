@@ -1,418 +1,237 @@
 <!doctype html>
 <html lang="en">
 <head>
-<script>window.SKINWELL_ANALYTICS={measurementId:"G-04FVQYXVSF",providerToken:"128738139"};</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SkinwellAI — Skincare Ingredient Scanner for iPhone</title>
+<meta name="description" content="Scan any cosmetic product with your iPhone camera. SkinwellAI reads the label and gives a formula score, how well it suits your skin, and every ingredient explained. Scores are never for sale.">
+<link rel="canonical" href="https://skinwellai.com/">
+<link rel="alternate" hreflang="en" href="https://skinwellai.com/">
+<link rel="alternate" hreflang="tr" href="https://skinwellai.com/tr/">
+<link rel="alternate" hreflang="x-default" href="https://skinwellai.com/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="theme-color" content="#150F18">
+<meta name="color-scheme" content="dark light">
+<meta name="application-name" content="SkinwellAI">
+<meta name="apple-itunes-app" content="app-id=6775651757">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SkinwellAI">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:title" content="SkinwellAI — Know what’s in your skincare before you buy">
+<meta property="og:description" content="Hold a product up to your camera: a formula score, your skin match and every ingredient explained. Scores are never for sale.">
+<meta property="og:url" content="https://skinwellai.com/">
+<meta property="og:image" content="https://skinwellai.com/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SkinwellAI — Know what’s in your skincare before you buy">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SkinwellAI — Know what’s in your skincare before you buy">
+<meta name="twitter:description" content="Hold a product up to your camera: a formula score, your skin match and every ingredient explained. Scores are never for sale.">
+<meta name="twitter:image" content="https://skinwellai.com/og.png">
+<link rel="preload" href="/assets/welly/w00.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" href="/assets/fonts/inter-normal-latin-5.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/cormorant-normal-latin-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=18a7bfdb">
+<script>window.SKINWELL_ANALYTICS={measurementId:"G-04FVQYXVSF",providerToken:"128738139"};window.SW={"lang":"en","bubble":["Hold it up. I’ll read the label.","That one’s not for you. Let’s find better."],"scene":{"ingredients":"INGREDIENTS","reading":"Reading label","example":"EXAMPLE PRODUCT","product":"Rose Lotion","verdict":"Not for you","formula":"Formula score","rows":[["Parfum","Avoid",1],["Alcohol Denat.","Drying",1],["Limonene","Allergen",3],["Glycerin","Helpful",2]],"better":"Better options from a verified catalog","disclaimer":"Illustrative example, fictional product.","shelf":"Your shelf","shelfSub":"3 products","clash":"Retinol + acid: alternate evenings","morning":"Morning","evening":"Evening","am":"Cleanser · Serum · SPF","pm":"Cleanser · Retinol · Cream"}};</script>
 <script src="/attribution.js" defer></script>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>SkinwellAI — Know what's in your skincare before you buy</title>
-<meta name="description" content="Point your camera at a cosmetic product. SkinwellAI reads the label and shows a formula score, how well it suits your skin, and every ingredient explained. A cosmetic information app, not a medical device." />
-<link rel="canonical" href="https://skinwellai.com/" />
-<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-<meta name="theme-color" content="#F4ECE2" />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="SkinwellAI — Know what's in your skincare before you buy" />
-<meta property="og:description" content="Hold a product up to your camera: a formula score, your skin match and every ingredient explained. Scores are never for sale." />
-<meta property="og:url" content="https://skinwellai.com/" />
-<meta property="og:image" content="https://skinwellai.com/og.svg" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="robots" content="index,follow" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<style>
-  :root{
-    /* soft-luxury "bohemian-clinical" palette — mirrors the app tokens */
-    --bg:#F4ECE2; --bg2:#FBF6EF; --fg:#2A2028; --dim:#7C6E66; --faint:#A99C92;
-    --card:#FFFCF7; --line:rgba(120,80,50,.14); --line2:rgba(120,80,50,.22);
-    --terra:#BE7449; --terra-d:#A9633F; --violet:#7E5FBE; --rose:#C56A52;
-    --amber:#B8862E; --cyan:#2E8C96; --ink:#241A26;
-    --shadow:0 20px 55px rgba(120,70,40,.10); --shadow-sm:0 8px 24px rgba(120,70,40,.08);
-    --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
-    --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    --r:22px; --maxw:1080px;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--fg);
-    font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-  a{color:inherit}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
-  .lift{background:
-    radial-gradient(1100px 560px at 82% -8%,rgba(126,95,190,.10) 0,transparent 58%),
-    radial-gradient(900px 520px at -8% 6%,rgba(190,116,73,.10) 0,transparent 55%),var(--bg)}
-  /* serif display type — the premium signature */
-  h1,h2,.price,.ring i,.final h2,.privacy h2{font-family:var(--serif);font-weight:600;letter-spacing:-.01em}
-  /* header */
-  header{position:sticky;top:0;z-index:20;backdrop-filter:saturate(180%) blur(14px);
-    background:rgba(244,236,226,.78);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.01em;font-size:19px;text-decoration:none;font-family:var(--serif)}
-  .brand .dot{width:28px;height:28px;border-radius:9px;background:linear-gradient(140deg,var(--terra),#d89a72);
-    display:grid;place-items:center;color:#fff;font-family:var(--serif);font-size:15px;font-weight:600;box-shadow:var(--shadow-sm)}
-  .nav .links{display:flex;gap:26px;align-items:center}
-  .nav .links a{color:var(--dim);text-decoration:none;font-size:14.5px;font-weight:500}
-  .nav .links a:hover{color:var(--fg)}
-  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 22px;
-    font-size:14.5px;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .12s ease,filter .12s ease}
-  .btn:active{transform:scale(.98)}
-  .btn-primary{background:var(--terra);color:#FFFCF7;box-shadow:0 10px 26px rgba(190,116,73,.30)}
-  .btn-primary:hover{background:var(--terra-d)}
-  .nav .links a.btn-primary{color:#FFFCF7;white-space:nowrap}
-  @media(max-width:640px){.nav .links a.btn-primary{padding:9px 15px;font-size:13.5px}}
-  .btn-ghost{background:var(--card);border-color:var(--line2);color:var(--fg)}
-  .btn-ghost:hover{border-color:var(--terra)}
-  .langbtn{font-size:13px;color:var(--dim);background:none;border:1px solid var(--line2);border-radius:999px;padding:7px 13px;cursor:pointer;font-weight:500}
-  .langbtn:hover{color:var(--fg);border-color:var(--terra)}
-  @media(max-width:720px){.nav .links a.hide-m{display:none}}
-  /* eyebrow / kicker — mono-style uppercase */
-  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
-    color:var(--terra-d);font-weight:600;background:rgba(190,116,73,.10);border:1px solid rgba(190,116,73,.24);padding:7px 14px;border-radius:999px}
-  .kicker{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra-d);font-weight:600}
-  /* hero */
-  .hero{padding:70px 0 40px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
-  h1{font-size:62px;line-height:1.02;margin:20px 0 18px}
-  h1 .accent{font-style:italic;color:var(--terra)}
-  .lead{font-size:19px;color:var(--dim);max-width:34ch;margin:0 0 28px;line-height:1.6}
-  .cta-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-  .trust{display:flex;gap:20px;flex-wrap:wrap;margin-top:24px;color:var(--faint);font-size:13.5px}
-  .trust b{color:var(--dim);font-weight:600}
-  /* phone mockup */
-  .phone{justify-self:center;width:304px;max-width:84vw;aspect-ratio:304/620;border-radius:46px;
-    background:linear-gradient(165deg,#fff,#f4ebe0);border:1px solid var(--line2);
-    box-shadow:var(--shadow);padding:13px;position:relative}
-  .screen{height:100%;border-radius:34px;overflow:hidden;background:linear-gradient(180deg,#FBF6EF,#F4ECE2);
-    border:1px solid var(--line);display:flex;flex-direction:column}
-  .screen .top{padding:20px 18px 10px}
-  .screen .k{font:11px/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;color:var(--faint)}
-  .screen .score{display:flex;align-items:center;gap:14px;margin:12px 0 4px}
-  .ring{width:78px;height:78px;border-radius:50%;background:
-    conic-gradient(var(--terra) 0 76%,rgba(120,80,50,.12) 76% 100%);display:grid;place-items:center}
-  .ring i{width:58px;height:58px;border-radius:50%;background:#FFFCF7;display:grid;place-items:center;font-size:24px;font-style:normal}
-  .screen h3{margin:2px 0 2px;font-size:18px;font-family:var(--serif);font-weight:600}
-  .screen .sub{color:var(--dim);font-size:12.5px;margin:0}
-  .bars{padding:10px 18px 16px;display:grid;gap:11px}
-  .bar{display:grid;gap:5px}
-  .bar .lbl{display:flex;justify-content:space-between;font-size:11.5px;color:var(--dim)}
-  .bar .track{height:7px;border-radius:6px;background:rgba(120,80,50,.10);overflow:hidden}
-  .bar .fill{height:100%;border-radius:6px}
-  .disc{margin-top:auto;padding:12px 18px;border-top:1px solid var(--line);font-size:10.5px;color:var(--faint)}
-  /* sections */
-  section{padding:60px 0}
-  .sec-h{text-align:center;max-width:660px;margin:0 auto 42px}
-  .sec-h h2{font-size:40px;margin:10px 0 12px}
-  .sec-h p{color:var(--dim);margin:0;font-size:17px}
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--shadow-sm)}
-  .step .n{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:18px;color:#FFFCF7;
-    background:linear-gradient(140deg,var(--terra),#d89a72);margin-bottom:14px}
-  .step h3{margin:0 0 6px;font-size:19px;font-family:var(--serif);font-weight:600}
-  .step p{margin:0;color:var(--dim);font-size:15px}
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .feat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:var(--shadow-sm)}
-  .feat .ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:21px;margin-bottom:14px;background:rgba(190,116,73,.10)}
-  .feat h3{margin:0 0 6px;font-size:18px;font-family:var(--serif);font-weight:600}
-  .feat p{margin:0;color:var(--dim);font-size:14.5px}
-  /* privacy band */
-  .privacy{background:linear-gradient(140deg,#241A26,#34283C);color:#F3EDE4;border-radius:30px;padding:46px;margin:0 22px;box-shadow:var(--shadow)}
-  .privacy .wrap2{max-width:920px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}
-  .privacy h2{color:#fff;font-size:36px;margin:8px 0 14px}
-  .privacy p{color:#cdbfd2;margin:0 0 10px;font-size:15.5px;line-height:1.6}
-  .privacy ul{list-style:none;padding:0;margin:0;display:grid;gap:13px}
-  .privacy li{display:flex;gap:11px;align-items:flex-start;font-size:14.5px;color:#ece3ef;line-height:1.55}
-  .privacy li .c{color:#E3A888;font-weight:700;flex-shrink:0}
-  .privacy .kicker{color:#E3A888}
-  /* pricing */
-  .plans{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px;margin:0 auto}
-  .plan{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;position:relative;box-shadow:var(--shadow-sm)}
-  .plan.best{border-color:var(--violet);box-shadow:0 20px 54px rgba(126,95,190,.18)}
-  .plan .tag{position:absolute;top:-13px;right:22px;background:var(--violet);color:#FFFCF7;
-    font-size:11px;font-weight:600;letter-spacing:.04em;padding:6px 13px;border-radius:999px}
-  .plan h3{margin:0 0 2px;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);font-weight:600}
-  .plan .price{font-size:46px;margin:6px 0 2px;color:var(--fg)}
-  .plan .price small{font-size:15px;color:var(--dim);font-weight:500;font-family:var(--sans)}
-  .plan .per{color:var(--faint);font-size:13.5px;margin:0 0 18px}
-  .plan ul{list-style:none;padding:0;margin:0 0 6px;display:grid;gap:10px}
-  .plan li{font-size:14.5px;color:var(--dim);display:flex;gap:9px}
-  .plan li .c{color:var(--terra);font-weight:700}
-  .plan.best li .c{color:var(--violet)}
-  .pnote{text-align:center;color:var(--faint);font-size:13px;margin-top:18px;max-width:620px;margin-left:auto;margin-right:auto}
-  /* faq */
-  .faq{max-width:760px;margin:0 auto;display:grid;gap:11px}
-  details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 20px;box-shadow:var(--shadow-sm)}
-  summary{cursor:pointer;padding:16px 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:16px}
-  summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";color:var(--terra);font-size:22px;font-weight:400}
-  details[open] summary::after{content:"–"}
-  details p{margin:0 0 16px;color:var(--dim);font-size:15px;line-height:1.6}
-  /* final cta */
-  .final{text-align:center;background:
-    radial-gradient(760px 380px at 50% -10%,rgba(190,116,73,.14),transparent 62%),var(--card);
-    border:1px solid var(--line);border-radius:30px;padding:60px 22px;margin:0 22px;box-shadow:var(--shadow-sm)}
-  .final h2{font-size:40px;margin:0 0 12px}
-  .final p{color:var(--dim);margin:0 0 24px;font-size:17px}
-  /* footer */
-  footer{margin-top:64px;border-top:1px solid var(--line);background:var(--bg2)}
-  .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:38px 0}
-  .foot .col h4{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin:0 0 14px;font-weight:600}
-  .foot .col a{display:block;color:var(--dim);text-decoration:none;font-size:14px;margin-bottom:9px}
-  .foot .col a:hover{color:var(--terra)}
-  .legal-line{color:var(--faint);font-size:12.5px;padding:0 0 32px;line-height:1.75}
-  /* responsive */
-  @media(max-width:820px){
-    .hero{grid-template-columns:1fr;text-align:center;padding-top:48px}
-    .lead{margin-left:auto;margin-right:auto}.cta-row{justify-content:center}.trust{justify-content:center}
-    .eyebrow{margin:0 auto}
-    .steps,.grid{grid-template-columns:1fr}
-    .privacy .wrap2{grid-template-columns:1fr}.plans{grid-template-columns:1fr}
-    h1{font-size:46px}.sec-h h2{font-size:32px}.privacy h2{font-size:30px}.final h2{font-size:32px}
-  }
-  /* product result demo */
-  .demo-rows{padding:6px 18px 14px;display:grid;gap:0}
-  .demo-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:13px}
-  .demo-row b{font-weight:600}
-  .chip{font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px;white-space:nowrap}
-  .chip.bad{color:var(--rose);background:rgba(197,106,82,.12)}
-  .chip.mid{color:var(--amber);background:rgba(184,134,46,.13)}
-  .chip.good{color:#2C7D5B;background:rgba(44,125,91,.12)}
-  .verdict{display:inline-block;margin-top:6px}
-  [data-lang="tr"] .en,[data-lang="en"] .tr{display:none}
-</style>
+<script src="/assets/site.js?v=18a7bfdb" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://skinwellai.com/#org","name":"SkinwellAI","url":"https://skinwellai.com/","logo":{"@type":"ImageObject","url":"https://skinwellai.com/assets/icon-512.png","width":512,"height":512},"email":"support@skinwellai.com","contactPoint":[{"@type":"ContactPoint","contactType":"customer support","email":"support@skinwellai.com","availableLanguage":["English","Turkish"]}],"sameAs":["https://apps.apple.com/app/id6775651757"]},{"@type":"WebSite","@id":"https://skinwellai.com/#website","url":"https://skinwellai.com/","name":"SkinwellAI","publisher":{"@id":"https://skinwellai.com/#org"},"inLanguage":["en","tr"]},{"@type":"WebPage","@id":"https://skinwellai.com/#webpage","url":"https://skinwellai.com/","name":"SkinwellAI — Skincare Ingredient Scanner for iPhone","description":"Scan any cosmetic product with your iPhone camera. SkinwellAI reads the label and gives a formula score, how well it suits your skin, and every ingredient explained. Scores are never for sale.","inLanguage":"en","isPartOf":{"@id":"https://skinwellai.com/#website"},"about":{"@id":"https://skinwellai.com/#app"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://skinwellai.com/og.png"},"dateModified":"2026-12-17","breadcrumb":{"@id":"https://skinwellai.com/#crumbs"}},{"@type":"BreadcrumbList","@id":"https://skinwellai.com/#crumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"SkinwellAI","item":"https://skinwellai.com/"}]},{"@type":["MobileApplication","SoftwareApplication"],"@id":"https://skinwellai.com/#app","name":"SkinwellAI","alternateName":["Skinwell AI","Skinwell AI Pro"],"description":"SkinwellAI is an iPhone app that reads the ingredient list of a cosmetic product with the camera and tells you what is in it: a formula score, a personal skin match and a plain-language explanation of every ingredient.","applicationCategory":"LifestyleApplication","applicationSubCategory":"Cosmetic ingredient scanner","operatingSystem":"iOS","inLanguage":["en","tr"],"url":"https://skinwellai.com/","installUrl":"https://apps.apple.com/app/id6775651757","downloadUrl":"https://apps.apple.com/app/id6775651757","image":"https://skinwellai.com/assets/icon-512.png","publisher":{"@id":"https://skinwellai.com/#org"},"featureList":["Product scanner","Formula score","Skin match","Every ingredient explained","Your shelf","Simple routine"],"offers":[{"@type":"Offer","name":"Skinwell AI Pro Monthly","price":"4.99","priceCurrency":"USD","category":"subscription","url":"https://apps.apple.com/app/id6775651757","availability":"https://schema.org/InStock"},{"@type":"Offer","name":"Skinwell AI Pro Annual","price":"44.99","priceCurrency":"USD","category":"subscription","url":"https://apps.apple.com/app/id6775651757","availability":"https://schema.org/InStock"}]},{"@type":"FAQPage","@id":"https://skinwellai.com/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What is SkinwellAI?","acceptedAnswer":{"@type":"Answer","text":"SkinwellAI is an iPhone app that scans cosmetic and skincare products. Point your camera at the front or the ingredient list and it shows a formula score, how well the product suits your skin, and every ingredient explained in plain language."}},{"@type":"Question","name":"Is this medical advice?","acceptedAnswer":{"@type":"Answer","text":"No. SkinwellAI is a cosmetic information app. It judges ingredient lists by rules and informs; it isn’t a medical device and doesn’t diagnose or treat. For lasting or severe symptoms, see a dermatologist."}},{"@type":"Question","name":"How is a score calculated?","acceptedAnswer":{"@type":"Answer","text":"By fixed rules based on published guidance, from the ingredient list: the same product and the same profile always give the same result. AI only reads the text on the label. Sources include AAD, NHS, WHO and CosIng."}},{"@type":"Question","name":"Where do my photos go?","acceptedAnswer":{"@type":"Answer","text":"A product photo goes to our AI provider (Anthropic) only to read the printed text, and we don’t store it. A face photo is used only if you choose the optional photo skin profile; it’s never sent to a third-party AI and is kept for at most 30 days. See our Privacy Policy and AI Data Processing pages."}},{"@type":"Question","name":"What if it doesn’t recognise my product?","acceptedAnswer":{"@type":"Answer","text":"Turn it around so the ingredient list can be read, search by name, or paste the list from a website. Results depend on the ingredient text available, so check the packaging too, especially for allergies."}},{"@type":"Question","name":"Which devices and languages does it support?","acceptedAnswer":{"@type":"Answer","text":"SkinwellAI is available for iPhone on the App Store, in English and Turkish."}},{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"Skinwell AI Pro is required to use the app: $4.99 per month or $44.99 per year (about $3.75 a month), shown in your local currency at checkout. There is no free tier and no lifetime plan. Apple bills the subscription."}},{"@type":"Question","name":"Can I cancel my subscription?","acceptedAnswer":{"@type":"Answer","text":"Yes, anytime from Apple Settings → Subscriptions. Access continues until the end of the current period."}},{"@type":"Question","name":"Can I delete my data?","acceptedAnswer":{"@type":"Answer","text":"Yes. Profile → Privacy & data → Delete my account erases your personal data and any face photos. Deleting your account doesn’t cancel an Apple subscription. See our Account Deletion page."}}]},{"@type":"HowTo","@id":"https://skinwellai.com/#howto","name":"How to check a skincare product with SkinwellAI","inLanguage":"en","step":[{"@type":"HowToStep","position":1,"name":"Show the product","text":"Front or ingredient list: hold it up and the camera does the rest. You can also search by name or paste a list."},{"@type":"HowToStep","position":2,"name":"Read the result","text":"A formula score that’s the same for everyone, and a skin match worked out for your skin type, goals and the ingredients you avoid."},{"@type":"HowToStep","position":3,"name":"Build your shelf","text":"Add what you use, spot products that clash, and get a simple morning + evening routine in the right order."}]}]}</script>
 </head>
-<body data-lang="en" class="lift">
-<header>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
   <div class="wrap nav">
-    <a class="brand" href="/"><span class="dot">S</span> SkinwellAI</a>
-    <nav class="links">
-      <a class="hide-m" href="#how"><span class="en">How it works</span><span class="tr">Nasıl çalışır</span></a>
-      <a class="hide-m" href="#features"><span class="en">Features</span><span class="tr">Özellikler</span></a>
-      <a class="hide-m" href="#privacy"><span class="en">Privacy</span><span class="tr">Gizlilik</span></a>
-      <a class="hide-m" href="#pricing"><span class="en">Pricing</span><span class="tr">Fiyatlar</span></a>
-      <button class="langbtn" id="lang" onclick="toggleLang()">Türkçe</button>
-      <a class="btn btn-primary" href="/get" data-app-store><span class="en">Get the app</span><span class="tr">Uygulamayı al</span></a>
+    <a class="brand" href="/" aria-label="SkinwellAI"><img src="/assets/brand-96.png" width="34" height="34" alt="">SkinwellAI</a>
+    <nav class="links" aria-label="Primary">
+      <a class="hide-m" href="#how">How it works</a>
+      <a class="hide-m" href="#features">Features</a>
+      <a class="hide-m" href="#privacy">Privacy</a>
+      <a class="hide-m" href="#pricing">Pricing</a>
+      <a class="langlink" href="/tr/" hreflang="tr" lang="tr" data-setlang="tr">Türkçe</a>
+      <a class="btn-nav" href="/get" data-app-store>Get the app</a>
     </nav>
   </div>
 </header>
 
+<main id="main">
 <!-- HERO -->
-<div class="wrap">
-  <section class="hero">
-    <div>
-      <span class="eyebrow">✦ <span class="en">Cosmetic product scanner</span><span class="tr">Kozmetik ürün tarayıcı</span></span>
-      <h1><span class="en">Know what's inside,<br><span class="accent">before you buy.</span></span><span class="tr">İçinde ne var,<br><span class="accent">almadan önce bil.</span></span></h1>
-      <p class="lead">
-        <span class="en">Hold a skincare product up to your camera. In seconds: a formula score, how well it suits your skin, and every ingredient explained.</span>
-        <span class="tr">Cilt bakım ürününü kameraya tut. Saniyeler içinde: formül skoru, cildine ne kadar uyduğu ve her bileşenin açıklaması.</span>
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="/get" data-app-store><span class="en">Get it on the App Store</span><span class="tr">App Store'dan al</span></a>
-        <a class="btn btn-ghost" href="#how"><span class="en">How it works →</span><span class="tr">Nasıl çalışır →</span></a>
+<div class="hero-track">
+  <section class="hero hero-stage dark grain" aria-labelledby="h1">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z"/></svg>Cosmetic ingredient scanner · iPhone</span>
+        <h1 id="h1">Know what’s inside,<br><em class="accent">before you buy.</em></h1>
+        <p class="lead">Hold a skincare product up to your camera. In seconds: a formula score, how well it suits your skin, and every ingredient explained.</p>
+        <div class="cta-row">
+          <a class="store " href="/get" data-app-store aria-label="Download on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+          <a class="ghost" href="#how">See how it works <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="price-line">iPhone · Skinwell AI Pro from $4.99/month · cancel anytime</p>
+        <ul class="trust">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7 20h10M4.5 8h15M4.5 8L2 14.5a3 3 0 0 0 5 0L4.5 8zM19.5 8L17 14.5a3 3 0 0 0 5 0L19.5 8z"/></svg>Scores are never for sale</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h10"/></svg>Sources you can check</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg>Not a diagnosis</li>
+        </ul>
       </div>
-      <div class="trust">
-        <span><b>⚖️ <span class="en">Scores are never for sale</span><span class="tr">Skorlar satılmaz</span></b></span>
-        <span><b>📚 <span class="en">Sources you can check</span><span class="tr">Kontrol edebileceğin kaynaklar</span></b></span>
-        <span><b>🩺 <span class="en">Not a diagnosis</span><span class="tr">Teşhis değildir</span></b></span>
+      <div class="hero-art">
+        <div class="welly-wrap">
+          <img class="prop p1" data-depth="26" data-rot="-14" src="/assets/welly/dropper.webp" width="260" height="593" alt="" aria-hidden="true">
+          <img class="prop p2" data-depth="40" data-rot="12" src="/assets/welly/pump.webp" width="360" height="729" alt="" aria-hidden="true">
+          <img class="prop p3" data-depth="18" data-rot="20" src="/assets/welly/tube.webp" width="260" height="516" alt="" aria-hidden="true">
+          <img class="poster" src="/assets/welly/w00.webp" width="520" height="520" alt="Welly, the axolotl guide of SkinwellAI, holding a skincare dropper bottle" fetchpriority="high" decoding="async">
+          <canvas id="welly-canvas" aria-hidden="true"></canvas>
+          <div class="bubble" role="status" aria-live="off">Hold it up. I’ll read the label.</div>
+          <div class="tag bad t1" data-at="0.2" aria-hidden="true"><i></i>Parfum<em>Avoid</em></div><div class="tag mid t2" data-at="0.34" aria-hidden="true"><i></i>Limonene<em>Allergen</em></div><div class="tag good t3" data-at="0.5" aria-hidden="true"><i></i>Glycerin<em>Helpful</em></div>
+        </div>
       </div>
     </div>
-    <!-- phone mockup (illustrative; fictional product) -->
-    <div class="phone" aria-hidden="true">
-      <div class="screen">
-        <div class="top">
-          <div class="k"><span class="en">EXAMPLE PRODUCT</span><span class="tr">ÖRNEK ÜRÜN</span></div>
-          <div class="score">
-            <div class="ring" style="background:conic-gradient(var(--rose) 0 28%,rgba(120,80,50,.12) 28% 100%)"><i>28</i></div>
-            <div>
-              <h3 class="en">“100% Natural” Rose Lotion</h3><h3 class="tr">“%100 Doğal” Gül Losyonu</h3>
-              <span class="chip bad verdict"><span class="en">Not for you</span><span class="tr">Sana uygun değil</span></span>
-            </div>
-          </div>
-        </div>
-        <div class="demo-rows">
-          <div class="demo-row"><b>Parfum</b><span class="chip bad"><span class="en">Avoid</span><span class="tr">Kaçın</span></span></div>
-          <div class="demo-row"><b>Alcohol Denat.</b><span class="chip bad"><span class="en">Drying</span><span class="tr">Kurutucu</span></span></div>
-          <div class="demo-row"><b>Limonene</b><span class="chip mid"><span class="en">Allergen</span><span class="tr">Alerjen</span></span></div>
-          <div class="demo-row"><b>Glycerin</b><span class="chip good"><span class="en">Helpful</span><span class="tr">Faydalı</span></span></div>
-        </div>
-        <div class="disc en">Illustrative example with a fictional product, read against a dry, sensitive skin profile.</div>
-        <div class="disc tr">Kurgusal bir ürünle, kuru ve hassas cilt profiline göre hazırlanmış örnek.</div>
-      </div>
-    </div>
+    <div class="scrollhint" aria-hidden="true">Scroll</div>
   </section>
 </div>
+<div class="curtain" aria-hidden="true"></div>
 
-<!-- HOW IT WORKS -->
-<div class="wrap"><section id="how">
-  <div class="sec-h">
-    <span class="kicker"><span class="en">How it works</span><span class="tr">Nasıl çalışır</span></span>
-    <h2><span class="en">Hold it up. That's it.</span><span class="tr">Kameraya tut. Hepsi bu.</span></h2>
-    <p><span class="en">Welly, your axolotl guide, walks you through it. The scoring itself is done by fixed rules, not by guesswork.</span><span class="tr">Aksolotl rehberin Welly sana eşlik eder. Puanlamayı tahmin değil, sabit kurallar yapar.</span></p>
+<!-- MARQUEE -->
+<section class="marquee-sec" aria-label="Reads every ingredient name on the label">
+  <p class="marquee-label">Reads every ingredient name on the label</p>
+  <div class="marquee" aria-hidden="true"><ul><li class="chip good"><i></i>Niacinamide</li><li class="chip bad"><i></i>Parfum</li><li class="chip good"><i></i>Hyaluronic Acid</li><li class="chip bad"><i></i>Alcohol Denat.</li><li class="chip good"><i></i>Ceramide NP</li><li class="chip mid"><i></i>Limonene</li><li class="chip good"><i></i>Panthenol</li><li class="chip mid"><i></i>Retinol</li><li class="chip good"><i></i>Glycerin</li><li class="chip mid"><i></i>Linalool</li><li class="chip mid"><i></i>Salicylic Acid</li><li class="chip good"><i></i>Squalane</li><li class="chip mid"><i></i>Phenoxyethanol</li><li class="chip good"><i></i>Tocopherol</li></ul><ul><li class="chip good"><i></i>Niacinamide</li><li class="chip bad"><i></i>Parfum</li><li class="chip good"><i></i>Hyaluronic Acid</li><li class="chip bad"><i></i>Alcohol Denat.</li><li class="chip good"><i></i>Ceramide NP</li><li class="chip mid"><i></i>Limonene</li><li class="chip good"><i></i>Panthenol</li><li class="chip mid"><i></i>Retinol</li><li class="chip good"><i></i>Glycerin</li><li class="chip mid"><i></i>Linalool</li><li class="chip mid"><i></i>Salicylic Acid</li><li class="chip good"><i></i>Squalane</li><li class="chip mid"><i></i>Phenoxyethanol</li><li class="chip good"><i></i>Tocopherol</li></ul></div>
+</section>
+
+<!-- STATEMENT -->
+<section class="statement" aria-labelledby="stmt">
+  <div class="wrap">
+    <span class="kicker rv">Why you can trust it</span>
+    <h2 class="big" id="stmt">Fixed rules, not guesswork. No brand can pay to change a score.</h2>
+    <div class="facts3"><div class="rv"><b>Same result, every time</b><p>The same product and the same profile always give the same result. AI only reads the text on the label.</p></div><div class="rv"><b>Sources you can check</b><p>Rules based on published guidance, with sources including AAD, NHS, WHO and CosIng.</p></div><div class="rv"><b>Information, not diagnosis</b><p>A cosmetic information app. It isn’t a medical device and doesn’t diagnose or treat.</p></div></div>
   </div>
-  <div class="steps">
-    <div class="step"><div class="n">1</div><h3 class="en">Show the product</h3><h3 class="tr">Ürünü göster</h3><p class="en">Front or ingredient list: hold it up and the camera does the rest. You can also search by name or paste a list.</p><p class="tr">Ön yüzü ya da içerik listesi: kameraya tut, gerisini kamera halleder. Adıyla da arayabilir ya da listeyi yapıştırabilirsin.</p></div>
-    <div class="step"><div class="n">2</div><h3 class="en">Read the result</h3><h3 class="tr">Sonucu oku</h3><p class="en">A formula score that's the same for everyone, and a skin match worked out for your skin type, goals and the ingredients you avoid.</p><p class="tr">Herkes için aynı olan formül skoru ve cilt tipine, hedeflerine ve kaçındığın bileşenlere göre hesaplanan cilt uyumu.</p></div>
-    <div class="step"><div class="n">3</div><h3 class="en">Build your shelf</h3><h3 class="tr">Rafını kur</h3><p class="en">Add what you use, spot products that clash, and get a simple morning + evening routine in the right order.</p><p class="tr">Kullandıklarını ekle, çakışan ürünleri gör ve doğru sırayla sade bir sabah + akşam rutini al.</p></div>
+</section>
+
+<!-- STORY (pinned) -->
+<section class="story" id="how" aria-labelledby="story-h">
+  <div class="story-track">
+    <div class="story-stage">
+      <div class="wrap story-grid">
+        <div class="head">
+          <span class="kicker">How it works</span>
+          <h2 id="story-h">Hold it up.<br><em class="accent">That’s it.</em></h2>
+          <p class="sub">Welly, your axolotl guide, walks you through it. The scoring itself is done by fixed rules, not by guesswork.</p>
+          <ol class="steps"><li class="step on"><span class="n">1</span><div><h3>Show the product</h3><p>Front or ingredient list: hold it up and the camera does the rest. You can also search by name or paste a list.</p></div></li><li class="step"><span class="n">2</span><div><h3>Read the result</h3><p>A formula score that’s the same for everyone, and a skin match worked out for your skin type, goals and the ingredients you avoid.</p></div></li><li class="step"><span class="n">3</span><div><h3>Build your shelf</h3><p>Add what you use, spot products that clash, and get a simple morning + evening routine in the right order.</p></div></li></ol>
+          <div class="m-steps"><div class="ms on"><h3>Show the product</h3><p>Front or ingredient list: hold it up and the camera does the rest. You can also search by name or paste a list.</p></div><div class="ms"><h3>Read the result</h3><p>A formula score that’s the same for everyone, and a skin match worked out for your skin type, goals and the ingredients you avoid.</p></div><div class="ms"><h3>Build your shelf</h3><p>Add what you use, spot products that clash, and get a simple morning + evening routine in the right order.</p></div></div>
+        </div>
+        <div class="phone-col">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="peek" aria-hidden="true">
+            <img class="on" src="/assets/welly/welly_peek.webp" width="640" height="434" alt="" loading="lazy">
+            <img src="/assets/welly/welly_peek_worried.webp" width="640" height="437" alt="" loading="lazy">
+            <img src="/assets/welly/welly_wave.webp" width="560" height="515" alt="" loading="lazy">
+          </div>
+          <div class="phone"><canvas id="scene" role="img" aria-label="Show the product → Read the result → Build your shelf"></canvas></div>
+        </div>
+      </div>
+    </div>
   </div>
-</section></div>
+</section>
 
 <!-- FEATURES -->
-<div class="wrap"><section id="features">
-  <div class="sec-h">
-    <span class="kicker"><span class="en">Features</span><span class="tr">Özellikler</span></span>
-    <h2><span class="en">Every label, finally readable</span><span class="tr">Her etiket, sonunda okunabilir</span></h2>
+<section class="features" id="features" aria-labelledby="feat-h">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="kicker">Features</span><h2 id="feat-h">Every label,<br><em class="accent">finally readable.</em></h2></div>
+    <div class="bento"><article class="feat xl rv" style="--d:0"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M4 12h16"/></svg></div><h3>Product scanner</h3><p>Point the camera at a cosmetic product and it reads the label for you. No label in view? Search by name or paste the list.</p><img class="mini-peek" src="/assets/welly/welly_peek.webp" width="120" height="81" alt="" loading="lazy"></article><article class="feat score rv" style="--d:1"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7 20h10M4.5 8h15M4.5 8L2 14.5a3 3 0 0 0 5 0L4.5 8zM19.5 8L17 14.5a3 3 0 0 0 5 0L19.5 8z"/></svg></div><h3>Formula score</h3><p>Irritants, fragrance, drying alcohol and allergens, weighed by evidence. The same for everyone.</p><div class="ringbox" aria-label="Example formula score"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="tr" cx="60" cy="60" r="50"/><circle class="fg" cx="60" cy="60" r="50"/></svg><b data-to="82">82</b></div></article><article class="feat wide rv" style="--d:2"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6"/></svg></div><h3>Skin match</h3><p>The same product doesn’t suit everyone: see how it fits your skin type, goals and avoid list.</p></article><article class="feat wide rv" style="--d:3"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></div><h3>Every ingredient explained</h3><p>In plain language, riskiest first, with what it does and the sources behind it. Better options from a verified catalog when something doesn’t suit you.</p></article><article class="feat wide rv" style="--d:4"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4v3h-4zM8.5 6h7l1.5 3v10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9z"/></svg></div><h3>Your shelf</h3><p>Track what you use and want to try, with alerts for products that shouldn’t share an evening and a plan that alternates them.</p></article><article class="feat wide rv" style="--d:5"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></div><h3>Simple routine</h3><p>A morning + evening routine built from your own shelf, in the right order. It updates when your shelf changes.</p></article></div>
   </div>
-  <div class="grid">
-    <div class="feat"><div class="ic">📷</div><h3 class="en">Product scanner</h3><h3 class="tr">Ürün tarayıcı</h3><p class="en">Point the camera at a cosmetic product and it reads the label for you. No label in view? Search or paste the list.</p><p class="tr">Kamerayı kozmetik bir ürüne tut, etiketi senin için okusun. Etiket görünmüyor mu? Ara ya da listeyi yapıştır.</p></div>
-    <div class="feat"><div class="ic">⚖️</div><h3 class="en">Formula score</h3><h3 class="tr">Formül skoru</h3><p class="en">Irritants, fragrance, drying alcohol and allergens, weighed by evidence. The same for everyone.</p><p class="tr">Tahriş ediciler, parfüm, kurutucu alkol ve alerjenler kanıta göre tartılır. Herkes için aynıdır.</p></div>
-    <div class="feat"><div class="ic">🎯</div><h3 class="en">Skin match</h3><h3 class="tr">Cilt uyumu</h3><p class="en">The same product doesn't suit everyone: see how it fits your skin type, goals and avoid list.</p><p class="tr">Aynı ürün herkese uymaz: cilt tipine, hedeflerine ve kaçınma listene nasıl uyduğunu gör.</p></div>
-    <div class="feat"><div class="ic">🔎</div><h3 class="en">Every ingredient explained</h3><h3 class="tr">Her bileşenin açıklaması</h3><p class="en">In plain language, riskiest first, with what it does and the sources behind it. Better options from a verified catalog when something doesn't suit you.</p><p class="tr">Sade bir dille, en riskliden başlayarak: ne işe yaradığı ve dayandığı kaynaklar. Sana uymadığında doğrulanmış katalogdan daha iyi seçenekler.</p></div>
-    <div class="feat"><div class="ic">🧴</div><h3 class="en">Your shelf</h3><h3 class="tr">Rafın</h3><p class="en">Track what you use and want to try, with alerts for products that shouldn't share an evening and a plan that alternates them.</p><p class="tr">Kullandıklarını ve denemek istediklerini takip et; aynı akşam kullanılmaması gereken ürünler için uyarı ve onları dönüşümlü kullanan bir plan al.</p></div>
-    <div class="feat"><div class="ic">🌗</div><h3 class="en">Simple routine</h3><h3 class="tr">Sade rutin</h3><p class="en">A morning + evening routine built from your own shelf, in the right order. It updates when your shelf changes.</p><p class="tr">Kendi rafından, doğru sırayla bir sabah + akşam rutini. Rafın değişince kendini günceller.</p></div>
+</section>
+
+<!-- AT A GLANCE -->
+<section class="glance" aria-labelledby="glance-h">
+  <div class="wrap">
+    <div class="glance-box rv">
+      <div><span class="kicker">At a glance</span><h2 class="serif" id="glance-h">SkinwellAI, in short</h2><p class="def">SkinwellAI is an iPhone app that reads the ingredient list of a cosmetic product with the camera and tells you what is in it: a formula score, a personal skin match and a plain-language explanation of every ingredient.</p></div>
+      <dl><dt>What it does</dt><dd>Scans cosmetic and skincare products, explains each ingredient, scores the formula and matches it to your skin profile.</dd><dt>Platform</dt><dd>iPhone, from the App Store.</dd><dt>Languages</dt><dd>English and Turkish.</dd><dt>How scores work</dt><dd>Fixed rules based on published guidance (sources include AAD, NHS, WHO, CosIng). Not generated by AI. Not for sale to brands.</dd><dt>Price</dt><dd>Skinwell AI Pro: $4.99 per month or $44.99 per year, billed by Apple. No free tier.</dd><dt>Your photos</dt><dd>Product photos are sent to our AI provider only to read the printed text and are not stored. The optional photo skin profile is kept for at most 30 days and never sent to a third-party AI.</dd><dt>Medical status</dt><dd>Cosmetic information. Not a medical device. Does not diagnose or treat.</dd><dt>Publisher</dt><dd>Demircan Yılmaz (sole proprietorship), Türkiye · support@skinwellai.com</dd></dl>
+    </div>
   </div>
-</section></div>
+</section>
 
 <!-- PRIVACY -->
-<section id="privacy">
-  <div class="privacy"><div class="wrap2">
-    <div>
-      <span class="kicker"><span class="en">Privacy &amp; trust</span><span class="tr">Gizlilik &amp; güven</span></span>
-      <h2><span class="en">Scan the product, not you.</span><span class="tr">Sen değil, ürün taranır.</span></h2>
-      <p class="en">SkinwellAI works from product labels and the skin profile you give it. No selfie needed.</p>
-      <p class="tr">SkinwellAI ürün etiketleri ve senin verdiğin cilt profiliyle çalışır. Selfie gerekmez.</p>
-    </div>
-    <ul>
-      <li><span class="c">✓</span> <span class="en">Product photos go to our AI provider (Anthropic) only to read the printed text, and we don't store them.</span><span class="tr">Ürün fotoğrafları yalnızca üzerindeki yazıyı okumak için yapay zekâ sağlayıcımıza (Anthropic) gönderilir ve saklanmaz.</span></li>
-      <li><span class="c">✓</span> <span class="en">Scores are worked out by fixed rules on our servers, not by AI. No brand can pay to change them.</span><span class="tr">Skorlar yapay zekâyla değil, sunucularımızda sabit kurallarla hesaplanır. Hiçbir marka bunları değiştirmek için ödeme yapamaz.</span></li>
-      <li><span class="c">✓</span> <span class="en">The photo skin profile is optional. A face photo is never sent to a third-party AI and is kept for at most 30 days.</span><span class="tr">Fotoğrafla cilt profili isteğe bağlıdır. Yüz fotoğrafı üçüncü taraf bir yapay zekâya asla gönderilmez ve en fazla 30 gün saklanır.</span></li>
-      <li><span class="c">✓</span> <span class="en">Export or delete your data anytime, right inside the app.</span><span class="tr">Verilerini istediğin zaman uygulama içinden dışa aktar veya sil.</span></li>
-    </ul>
-  </div></div>
+<section class="privacy dark" id="privacy" aria-labelledby="priv-h">
+  <img class="privacy-peek" src="/assets/welly/welly_peek.webp" width="640" height="434" alt="" loading="lazy" aria-hidden="true">
+  <div class="wrap">
+    <div class="rv"><span class="kicker">Privacy &amp; trust</span><h2 id="priv-h">Scan the product,<br><em class="accent">not you.</em></h2><p class="sub">SkinwellAI works from product labels and the skin profile you give it. No selfie needed.</p></div>
+    <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Product photos go to our AI provider (Anthropic) only to read the printed text, and we don’t store them.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Scores are worked out by fixed rules on our servers, not by AI. No brand can pay to change them.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>The photo skin profile is optional. A face photo is never sent to a third-party AI and is kept for at most 30 days.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Export or delete your data anytime, right inside the app.</span></li></ul>
+  </div>
 </section>
 
 <!-- PRICING -->
-<div class="wrap"><section id="pricing">
-  <div class="sec-h">
-    <span class="kicker"><span class="en">Pricing</span><span class="tr">Fiyatlandırma</span></span>
-    <h2><span class="en">One subscription, everything in it</span><span class="tr">Tek abonelik, her şey içinde</span></h2>
-    <p><span class="en">SkinWell Pro is required to use the app. There's no free tier.</span><span class="tr">Uygulamayı kullanmak için SkinWell Pro gerekir. Ücretsiz sürüm yoktur.</span></p>
-  </div>
-  <div class="plans">
-    <div class="plan">
-      <h3 class="en">Pro Monthly</h3><h3 class="tr">Pro Aylık</h3>
-      <div class="price">$4.99 <small>/ <span class="en">mo</span><span class="tr">ay</span></small></div>
-      <p class="per en">Billed monthly · cancel anytime</p><p class="per tr">Aylık faturalanır · istediğin zaman iptal</p>
-      <ul>
-        <li><span class="c">✓</span> <span class="en">Product scanner and skin match</span><span class="tr">Ürün tarayıcı ve cilt uyumu</span></li>
-        <li><span class="c">✓</span> <span class="en">Every ingredient, with sources</span><span class="tr">Her bileşen, kaynaklarıyla</span></li>
-        <li><span class="c">✓</span> <span class="en">Shelf, clash alerts and routine</span><span class="tr">Raf, çakışma uyarıları ve rutin</span></li>
-      </ul>
-    </div>
-    <div class="plan best">
-      <span class="tag"><span class="en">Best value</span><span class="tr">En avantajlı</span></span>
-      <h3 class="en">Pro Annual</h3><h3 class="tr">Pro Yıllık</h3>
-      <div class="price">$44.99 <small>/ <span class="en">yr</span><span class="tr">yıl</span></small></div>
-      <p class="per en">≈ $3.75/mo · billed yearly</p><p class="per tr">≈ $3.75/ay · yıllık faturalanır</p>
-      <ul>
-        <li><span class="c">✓</span> <span class="en">Everything in Pro Monthly</span><span class="tr">Pro Aylık'taki her şey</span></li>
-        <li><span class="c">✓</span> <span class="en">Best price per month</span><span class="tr">Aylık en iyi fiyat</span></li>
-        <li><span class="c">✓</span> <span class="en">Auto-renews; cancel anytime in Settings</span><span class="tr">Otomatik yenilenir; Ayarlar'dan iptal</span></li>
-      </ul>
-    </div>
-  </div>
-  <p class="pnote"><span class="en">No free trial · no lifetime plan · prices shown in your local currency at checkout. Subscriptions are billed by Apple and renew automatically unless cancelled at least 24h before the period ends.</span><span class="tr">Ücretsiz deneme yok · ömür boyu plan yok · fiyatlar ödemede yerel para biriminde gösterilir. Abonelikler Apple tarafından faturalanır ve dönem bitiminden en az 24 saat önce iptal edilmezse otomatik yenilenir.</span></p>
-</section></div>
-
-<!-- FAQ -->
-<div class="wrap"><section id="faq">
-  <div class="sec-h">
-    <span class="kicker">FAQ</span>
-    <h2><span class="en">Good questions</span><span class="tr">Güzel sorular</span></h2>
-  </div>
-  <div class="faq">
-    <details><summary><span class="en">Is this medical advice?</span><span class="tr">Bu tıbbi tavsiye mi?</span></summary>
-      <p class="en">No. SkinwellAI is a cosmetic information app. It judges ingredient lists by rules and informs; it isn't a medical device and doesn't diagnose or treat. For lasting or severe symptoms, see a dermatologist.</p>
-      <p class="tr">Hayır. SkinwellAI bir kozmetik bilgi uygulamasıdır. İçerik listelerini kurallarla değerlendirir ve bilgi verir; tıbbi cihaz değildir, teşhis veya tedavi sağlamaz. Kalıcı ya da şiddetli belirtilerde bir dermatoloğa danış.</p></details>
-    <details><summary><span class="en">Where do my photos go?</span><span class="tr">Fotoğraflarım nereye gidiyor?</span></summary>
-      <p class="en">A product photo goes to our AI provider (Anthropic) only to read the printed text, and we don't store it. A face photo is used only if you choose the optional photo skin profile; it's never sent to a third-party AI and is kept for at most 30 days. See our Privacy Policy and AI Data Processing pages.</p>
-      <p class="tr">Ürün fotoğrafı yalnızca üzerindeki yazıyı okumak için yapay zekâ sağlayıcımıza (Anthropic) gönderilir ve saklanmaz. Yüz fotoğrafı yalnızca isteğe bağlı fotoğrafla cilt profilini seçersen kullanılır; üçüncü taraf bir yapay zekâya asla gönderilmez ve en fazla 30 gün saklanır. Gizlilik ve AI Veri İşleme sayfalarına bak.</p></details>
-    <details><summary><span class="en">How is a score calculated?</span><span class="tr">Skor nasıl hesaplanıyor?</span></summary>
-      <p class="en">By fixed rules based on published guidance, from the ingredient list: the same product and the same profile always give the same result. AI only reads the text on the label. Sources include AAD, NHS, WHO and CosIng.</p>
-      <p class="tr">İçerik listesinden, yayımlanmış rehberlere dayanan sabit kurallarla: aynı ürün ve aynı profil her zaman aynı sonucu verir. Yapay zekâ yalnızca etiketteki yazıyı okur. Kaynaklar arasında AAD, NHS, WHO ve CosIng vardır.</p></details>
-    <details><summary><span class="en">What if it doesn't recognise my product?</span><span class="tr">Ürünümü tanımazsa ne olur?</span></summary>
-      <p class="en">Turn it around so the ingredient list can be read, search by name, or paste the list from a website. Results depend on the ingredient text available, so check the packaging too, especially for allergies.</p>
-      <p class="tr">Ürünü çevirip içerik listesini okut, adıyla ara ya da listeyi bir siteden yapıştır. Sonuçlar mevcut içerik metnine dayanır; özellikle alerjilerin için ambalajı da kontrol et.</p></details>
-    <details><summary><span class="en">Can I cancel my subscription?</span><span class="tr">Aboneliğimi iptal edebilir miyim?</span></summary>
-      <p class="en">Yes — anytime from Apple Settings → Subscriptions. Access continues until the end of the current period.</p>
-      <p class="tr">Evet — istediğin zaman Apple Ayarlar → Abonelikler'den. Erişim mevcut dönem sonuna kadar sürer.</p></details>
-    <details><summary><span class="en">Can I delete my data?</span><span class="tr">Verilerimi silebilir miyim?</span></summary>
-      <p class="en">Yes. Profile → Privacy &amp; data → Delete my account erases your personal data and any face photos. Deleting your account doesn't cancel an Apple subscription. See our Account Deletion page.</p>
-      <p class="tr">Evet. Profil → Gizlilik ve veriler → Hesabımı sil, kişisel verilerini ve varsa yüz fotoğraflarını siler. Hesabı silmek Apple aboneliğini iptal etmez. Hesap Silme sayfasına bak.</p></details>
-  </div>
-</section></div>
-
-<!-- FINAL CTA -->
-<section>
-  <div class="final">
-    <h2><span class="en">Read the label before you buy.</span><span class="tr">Almadan önce etiketi oku.</span></h2>
-    <p><span class="en">Start with the next product you pick up.</span><span class="tr">Eline aldığın bir sonraki üründen başla.</span></p>
-    <a class="btn btn-primary" href="/get" data-app-store style="padding:15px 30px"><span class="en">Get it on the App Store</span><span class="tr">App Store'dan al</span></a>
-    <p style="color:var(--faint);font-size:13px;margin-top:16px"><span class="en">For iPhone</span><span class="tr">iPhone için</span></p>
+<section class="pricing" id="pricing" aria-labelledby="price-h">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="kicker">Pricing</span><h2 id="price-h">One subscription,<br><em class="accent">everything in it.</em></h2><p>Skinwell AI Pro is required to use the app. There’s no free tier.</p></div>
+    <div class="plans"><div class="plan rv"><h3>Pro Monthly</h3><div class="price">$4.99 <small>/ mo</small></div><p class="per">Billed monthly · cancel anytime</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Product scanner and skin match</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Every ingredient, with sources</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Shelf, clash alerts and routine</span></li></ul></div><div class="plan best rv"><span class="tag2">Best value</span><h3>Pro Annual</h3><div class="price">$44.99 <small>/ yr</small></div><p class="per">≈ $3.75/mo · billed yearly</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Everything in Pro Monthly</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Best price per month</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Auto-renews; cancel anytime in Settings</span></li></ul></div></div>
+    <p class="pnote">No free trial · no lifetime plan · prices shown in your local currency at checkout. Subscriptions are billed by Apple and renew automatically unless cancelled at least 24h before the period ends.</p>
+    <div class="after"><a class="store sm" href="/get" data-app-store aria-label="Download on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
   </div>
 </section>
 
-<!-- FOOTER -->
+<!-- FAQ -->
+<section class="faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="kicker">FAQ</span><h2 id="faq-h">Good questions</h2></div>
+    <div class="faq-list"><details class="rv"><summary>What is SkinwellAI?</summary><p>SkinwellAI is an iPhone app that scans cosmetic and skincare products. Point your camera at the front or the ingredient list and it shows a formula score, how well the product suits your skin, and every ingredient explained in plain language.</p></details><details class="rv"><summary>Is this medical advice?</summary><p>No. SkinwellAI is a cosmetic information app. It judges ingredient lists by rules and informs; it isn’t a medical device and doesn’t diagnose or treat. For lasting or severe symptoms, see a dermatologist.</p></details><details class="rv"><summary>How is a score calculated?</summary><p>By fixed rules based on published guidance, from the ingredient list: the same product and the same profile always give the same result. AI only reads the text on the label. Sources include AAD, NHS, WHO and CosIng.</p></details><details class="rv"><summary>Where do my photos go?</summary><p>A product photo goes to our AI provider (Anthropic) only to read the printed text, and we don’t store it. A face photo is used only if you choose the optional photo skin profile; it’s never sent to a third-party AI and is kept for at most 30 days. See our Privacy Policy and AI Data Processing pages.</p></details><details class="rv"><summary>What if it doesn’t recognise my product?</summary><p>Turn it around so the ingredient list can be read, search by name, or paste the list from a website. Results depend on the ingredient text available, so check the packaging too, especially for allergies.</p></details><details class="rv"><summary>Which devices and languages does it support?</summary><p>SkinwellAI is available for iPhone on the App Store, in English and Turkish.</p></details><details class="rv"><summary>How much does it cost?</summary><p>Skinwell AI Pro is required to use the app: $4.99 per month or $44.99 per year (about $3.75 a month), shown in your local currency at checkout. There is no free tier and no lifetime plan. Apple bills the subscription.</p></details><details class="rv"><summary>Can I cancel my subscription?</summary><p>Yes, anytime from Apple Settings → Subscriptions. Access continues until the end of the current period.</p></details><details class="rv"><summary>Can I delete my data?</summary><p>Yes. Profile → Privacy &amp; data → Delete my account erases your personal data and any face photos. Deleting your account doesn’t cancel an Apple subscription. See our Account Deletion page.</p></details></div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final dark grain" aria-labelledby="final-h">
+  <div class="wrap">
+    <h2 id="final-h" class="rv">Read the label<br><em class="accent">before you buy.</em></h2>
+    <p class="sub rv">Start with the next product you pick up.</p>
+    <div class="cta-row rv"><a class="store " href="/get" data-app-store aria-label="Download on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
+    <p class="price-line rv" style="margin-top:14px">For iPhone</p>
+    <div class="qr rv"><div class="code"><img src="/assets/qr-app-store.svg" width="76" height="76" alt="QR code that opens SkinwellAI on the App Store" loading="lazy"></div><p><b>On a computer?</b>Scan with your iPhone camera to open the App Store.</p></div>
+    <div class="final-art rv-scale">
+      <img class="prop f1" data-depth="10" src="/assets/welly/tube.webp" width="260" height="516" alt="" loading="lazy" aria-hidden="true">
+      <img class="prop f2" data-depth="12" src="/assets/welly/pump.webp" width="360" height="729" alt="" loading="lazy" aria-hidden="true">
+      <img class="prop f3" data-depth="8" src="/assets/welly/dropper.webp" width="260" height="593" alt="" loading="lazy" aria-hidden="true">
+      <img class="hero-welly" src="/assets/welly/welly_hero.webp" width="720" height="722" alt="Welly, the axolotl guide of SkinwellAI, holding a skincare dropper bottle" loading="lazy">
+    </div>
+  </div>
+</section>
+</main>
+
 <footer>
   <div class="wrap foot">
-    <div class="col" style="max-width:290px">
-      <a class="brand" href="/" style="margin-bottom:12px"><span class="dot">S</span> SkinwellAI</a>
-      <p style="color:var(--dim);font-size:14px;margin:0;line-height:1.6">
-        <span class="en">Know what's in your skincare before you buy it. Cosmetic information — not a medical device.</span>
-        <span class="tr">Cilt bakım ürününün içinde ne olduğunu almadan önce bil. Kozmetik bilgi — tıbbi cihaz değildir.</span>
-      </p>
+    <div class="col about">
+      <a class="brand" href="/"><img src="/assets/brand-96.png" width="34" height="34" alt="">SkinwellAI</a>
+      <p>Know what’s in your skincare before you buy it. Cosmetic information — not a medical device.</p>
     </div>
     <div class="col">
-      <h4><span class="en">Product</span><span class="tr">Ürün</span></h4>
-      <a href="#how"><span class="en">How it works</span><span class="tr">Nasıl çalışır</span></a>
-      <a href="#features"><span class="en">Features</span><span class="tr">Özellikler</span></a>
-      <a href="#pricing"><span class="en">Pricing</span><span class="tr">Fiyatlandırma</span></a>
+      <h4>Product</h4>
+      <a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
     </div>
+    <div class="col"><h4>Legal</h4><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="/subscription-terms">Subscription Terms</a><a href="/ai-data">AI Data Processing</a><a href="/account-deletion">Account Deletion</a></div>
     <div class="col">
-      <h4>Legal</h4>
-      <a href="/privacy"><span class="en">Privacy Policy</span><span class="tr">Gizlilik Politikası</span></a>
-      <a href="/terms"><span class="en">Terms of Use</span><span class="tr">Kullanım Koşulları</span></a>
-      <a href="/subscription-terms"><span class="en">Subscription Terms</span><span class="tr">Abonelik Şartları</span></a>
-      <a href="/ai-data"><span class="en">AI Data Processing</span><span class="tr">AI Veri İşleme</span></a>
-      <a href="/account-deletion"><span class="en">Account Deletion</span><span class="tr">Hesap Silme</span></a>
-    </div>
-    <div class="col">
-      <h4><span class="en">Company</span><span class="tr">Şirket</span></h4>
-      <a href="/support"><span class="en">Support</span><span class="tr">Destek</span></a>
-      <a href="/contact"><span class="en">Contact</span><span class="tr">İletişim</span></a>
-      <a href="mailto:support@skinwellai.com">support@skinwellai.com</a>
+      <h4>Company</h4>
+      <a href="/support">Support</a><a href="/contact">Contact</a><a href="mailto:support@skinwellai.com">support@skinwellai.com</a>
+      <a href="/tr/" hreflang="tr" lang="tr" data-setlang="tr">Türkçe</a>
     </div>
   </div>
   <div class="wrap legal-line">
     © <span id="yr">2026</span> Demircan Yılmaz (SkinwellAI) · şahıs işletmesi / sole proprietorship, Türkiye ·
     Cevizli Mah. Ulubey Sk. Nursanlar Plaza A Blok No: 4A, Kartal, İstanbul 34862, Türkiye ·
-    <span class="en">SkinwellAI is a cosmetic information product, not a medical device, and does not provide diagnosis or treatment.</span>
-    <span class="tr">SkinwellAI kozmetik bir bilgi ürünüdür, tıbbi cihaz değildir ve teşhis veya tedavi sağlamaz.</span>
+    SkinwellAI is a cosmetic information product, not a medical device, and does not provide diagnosis or treatment.
   </div>
 </footer>
 
-<script>
-  function toggleLang(){
-    var b=document.body, next=b.getAttribute('data-lang')==='en'?'tr':'en';
-    b.setAttribute('data-lang',next);
-    document.getElementById('lang').textContent = next==='en' ? 'Türkçe' : 'English';
-    document.documentElement.lang = next;
-    try{localStorage.setItem('sw_lang',next)}catch(e){}
-  }
-  (function(){
-    var saved; try{saved=localStorage.getItem('sw_lang')}catch(e){}
-    var nav=(navigator.language||'en').toLowerCase();
-    var lang = saved || (nav.indexOf('tr')===0 ? 'tr' : 'en');
-    if(lang==='tr'){document.body.setAttribute('data-lang','tr');document.getElementById('lang').textContent='English';document.documentElement.lang='tr';}
-    document.getElementById('yr').textContent = new Date().getFullYear();
-  })();
-</script>
+<div class="bar" role="complementary" aria-label="SkinwellAI">
+  <img src="/assets/brand-96.png" width="40" height="40" alt="">
+  <p>SkinwellAI<small>Scan before you buy</small></p>
+  <a href="/get" data-app-store>Get the app</a>
+</div>
+<div class="toast" role="status"><span lang="tr">Bu sayfa Türkçe de var.</span><a href="/tr/" hreflang="tr" lang="tr" data-setlang="tr">Türkçe aç</a><button type="button" aria-label="Close">×</button></div>
 </body>
 </html>

@@ -86,11 +86,11 @@
   ['tube', 'pump', 'dropper'].forEach(function (n) {
     var im = new Image(); im.onload = function () { sceneKey = -1; request(); }; im.src = '/assets/welly/' + n + '.webp'; imgs[n] = im;
   });
-  var INK = '#241A26', DIM = '#645760', CORAL = '#F2766B', BAD = '#C65A47', WARN = '#B8862E', GOOD = '#2C8A63';
+  var INK = '#232323', DIM = '#5C5753', CORAL = '#12786D', BAD = '#C65A47', WARN = '#B8862E', GOOD = '#2C8A63';
   var TONE = { 1: BAD, 3: WARN, 2: GOOD, 0: '#3b3139' };
   var words = [['Aqua', 0], ['Glycerin', 2], ['Alcohol Denat.', 1], ['Cetearyl Alcohol', 0], ['Parfum', 1], ['Limonene', 3], ['Phenoxyethanol', 0], ['Tocopherol', 2], ['Linalool', 3], ['Panthenol', 2], ['Sodium Hyaluronate', 2], ['Citric Acid', 0]];
   var layout = null;
-  var SANS = '"Inter",-apple-system,"Segoe UI",sans-serif', SERIF = '"Cormorant Garamond",Georgia,serif';
+  var SANS = '"Instrument Sans",-apple-system,"Segoe UI",sans-serif', SERIF = '"Instrument Sans",-apple-system,"Segoe UI",sans-serif';
 
   function rr(c, x, y, w, h, r) {
     c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath();
@@ -122,9 +122,9 @@
   }
 
   function drawCamera(c, a) {
-    var g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1d1421'); g.addColorStop(1, '#0f0a12');
+    var g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#16302c'); g.addColorStop(1, '#0a1715');
     c.fillStyle = g; c.fillRect(0, 0, W, H);
-    var rg = c.createRadialGradient(150, 270, 20, 150, 270, 300); rg.addColorStop(0, 'rgba(242,118,107,.16)'); rg.addColorStop(1, 'rgba(242,118,107,0)');
+    var rg = c.createRadialGradient(150, 270, 20, 150, 270, 300); rg.addColorStop(0, 'rgba(46,196,170,.16)'); rg.addColorStop(1, 'rgba(46,196,170,0)');
     c.fillStyle = rg; c.fillRect(0, 0, W, H);
     // paper label
     var cx = 28, cy = 96, cw = 244, ch = layout.bottom - 96 + 26;
@@ -150,9 +150,9 @@
     // beam
     if (a > 0 && a < 1) {
       var bg = c.createLinearGradient(0, beamY - 46, 0, beamY + 4);
-      bg.addColorStop(0, 'rgba(242,118,107,0)'); bg.addColorStop(1, 'rgba(242,118,107,.42)');
+      bg.addColorStop(0, 'rgba(46,196,170,0)'); bg.addColorStop(1, 'rgba(46,196,170,.42)');
       c.fillStyle = bg; c.fillRect(cx, beamY - 46, cw, 50);
-      c.fillStyle = '#FF9E8F'; c.shadowColor = '#F2766B'; c.shadowBlur = 14; c.fillRect(cx + 6, beamY, cw - 12, 2); c.shadowBlur = 0;
+      c.fillStyle = '#8FF0DC'; c.shadowColor = '#2EC4AA'; c.shadowBlur = 14; c.fillRect(cx + 6, beamY, cw - 12, 2); c.shadowBlur = 0;
     }
     // viewfinder corners
     c.strokeStyle = 'rgba(255,255,255,.92)'; c.lineWidth = 3; c.lineCap = 'round';
@@ -170,7 +170,7 @@
 
   function drawResult(c, b, t) {
     // t = time-ish progress inside the result phase for staggered rows
-    var g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#FBF6EF'); g.addColorStop(1, '#F4ECE2');
+    var g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#FBF7F4'); g.addColorStop(1, '#F4ECE7');
     c.fillStyle = g; c.fillRect(0, 0, W, H);
     text(c, S.example || 'EXAMPLE PRODUCT', 24, 72, '600 10px ' + SANS, '#8c7f78');
     var score = Math.round(28 * easeOut(ss(0, .8, t)));
@@ -210,7 +210,7 @@
   }
 
   function drawShelf(c, t) {
-    var g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#FBF6EF'); g.addColorStop(1, '#F4ECE2');
+    var g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#FBF7F4'); g.addColorStop(1, '#F4ECE7');
     c.fillStyle = g; c.fillRect(0, 0, W, H);
     text(c, S.shelf || 'Your shelf', 24, 84, '600 28px ' + SERIF, INK);
     text(c, S.shelfSub || '3 products', 24, 104, '500 12px ' + SANS, DIM);

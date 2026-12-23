@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skinwell</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/assets/icon-192.png">
+<!-- The button of the sign-in mail opens this page: /signin#token=…&l=tr.
+     The token stays in the fragment, so no server or log ever sees it, and
+     this page loads no analytics and no third-party file. Opening the page
+     spends nothing (mail scanners open links too); only the app does. -->
+<style>
+  :root { color-scheme: light dark; --page:#F4EEFB; --card:#fff; --ink:#481E37; --dim:#7A5A6D; }
+  @media (prefers-color-scheme: dark) { :root { --page:#1B0F17; --card:#2A1723; --ink:#FBF1F8; --dim:#CDB4C4; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px 16px; background: var(--page); color: var(--ink);
+         font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; text-align: center; }
+  main { width: 100%; max-width: 400px; background: var(--card); border-radius: 28px; padding: 36px 24px 30px; }
+  img { width: 76px; height: 76px; border-radius: 18px; }
+  h1 { font-size: 25px; line-height: 1.25; margin: 18px 0 8px; }
+  p { margin: 0; color: var(--dim); }
+  a.go { display: block; margin: 24px 0 18px; padding: 16px; border-radius: 28px; background: #A93A84; color: #fff; font-weight: 600; text-decoration: none; }
+  [hidden], html[lang="en"] .tr, html[lang="tr"] .en { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <img src="/assets/icon-192.png" alt="">
+  <section id="open" hidden>
+    <h1><span class="tr">Girişe bir dokunuş kaldı</span><span class="en">One tap and you’re in</span></h1>
+    <p><span class="tr">Uygulama kendiliğinden açılmadıysa düğmeye dokun.</span><span class="en">If the app didn’t open by itself, tap the button.</span></p>
+    <a class="go" id="go" href="#"><span class="tr">Skinwell’i aç</span><span class="en">Open Skinwell</span></a>
+    <p><span class="tr">Açılmıyorsa postadaki 6 haneli kodu uygulamaya yaz.</span><span class="en">Not opening? Type the 6-digit code from the mail in the app.</span></p>
+  </section>
+  <section id="type">
+    <h1><span class="tr">Kodu uygulamaya yaz</span><span class="en">Type the code in the app</span></h1>
+    <p><span class="tr">Bu bağlantı Skinwell’in kurulu olduğu telefonda çalışır. Postadaki 6 haneli kodu uygulamaya yazarak da girebilirsin.</span><span class="en">This link works on the phone that has Skinwell. You can also type the 6-digit code from the mail in the app.</span></p>
+  </section>
+</main>
+<script>
+(function () {
+  var q = {};
+  location.hash.slice(1).split('&').forEach(function (p) { var i = p.indexOf('='); if (i > 0) q[p.slice(0, i)] = p.slice(i + 1); });
+  var lang = q.l === 'tr' || q.l === 'en' ? q.l : (navigator.language || 'en').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+  document.documentElement.lang = lang;
+  var phone = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (!phone || !/^[A-Za-z0-9_-]{20,100}$/.test(q.token || '')) return;
+  var url = 'skinwell://auth-callback?token=' + q.token;
+  document.getElementById('go').href = url;
+  document.getElementById('open').hidden = false;
+  document.getElementById('type').hidden = true;
+  location.href = url;
+})();
+</script>
+</body>
+</html>

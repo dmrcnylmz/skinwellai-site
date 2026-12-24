@@ -4,7 +4,7 @@
 
 Key facts (last updated 2026-12-20):
 - Platform: iPhone (App Store, app id 6775651757). Download: https://apps.apple.com/app/id6775651757
-- Price: Skinwell AI Pro subscription, $4.99 per week, $9.99 per month (3-day free trial) or $34.99 per year (3-day free trial), billed by Apple. First product scan is free; no lifetime plan.
+- Price: Skinwell AI Pro subscription, $4.99 per week, $9.99 per month (3-day free trial) or $59.99 per year from December 25, 2026 (3-day free trial), billed by Apple. First product scan is free; no lifetime plan.
 - Scoring: fixed rules, same product and same profile give the same result. Sources include AAD, NHS, WHO and CosIng.
 - Privacy: product photos go to the AI provider only to read the printed text and are not stored. The optional photo skin profile is kept at most 30 days and is never sent to a third-party AI. Data can be exported or deleted inside the app.
 - Publisher: Demircan Yılmaz (sole proprietorship), Istanbul, Türkiye. Contact: support@skinwellai.com
